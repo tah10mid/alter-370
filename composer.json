@@ -1,0 +1,14 @@
+{
+  "name": "alter370/thesisfinder",
+  "description": "Thesis & Project Finder System.",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}

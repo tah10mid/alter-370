@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty dashboard — ThesisFinder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/pages/dashboard-teacher.html">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+        ThesisFinder
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/pages/dashboard-teacher.html" class="active">Dashboard</a></li>
+        <li><a href="/pages/browse.html">Browse</a></li>
+        <li><a href="/pages/my-projects.html">My projects</a></li>
+        <li><a href="/pages/team-requests.html">Requests</a></li>
+        <li><a href="/pages/messages.html">Messages</a></li>
+      </ul>
+      <div class="nav-spacer"></div>
+      <div class="nav-actions">
+        <a href="/pages/project-create.html" class="btn btn-primary btn-sm">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          New thesis slot
+        </a>
+        <a href="/pages/profile.html" class="avatar avatar-sm color-2" title="Profile">AR</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container section">
+      <div class="page-header">
+        <div>
+          <h1 class="serif" style="font-weight: 500;">Good afternoon, <em style="color: var(--c-accent); font-style: italic;">Dr. Rahman</em></h1>
+          <p class="subtitle">3 students are waiting on your reply.</p>
+        </div>
+        <div class="flex gap-2">
+          <a href="/pages/team-requests.html" class="btn btn-secondary">Review requests</a>
+          <a href="/pages/project-create.html" class="btn btn-primary">Post a slot</a>
+        </div>
+      </div>
+
+      <div class="grid grid-4 mb-6">
+        <div class="stat">
+          <div class="stat-label">Active supervisions</div>
+          <div class="stat-value">7</div>
+          <div class="stat-trend">2 thesis · 5 project</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Open thesis slots</div>
+          <div class="stat-value">2</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Pending requests</div>
+          <div class="stat-value">3</div>
+          <div class="stat-trend" style="color: var(--c-warn);">Waiting on you</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Unread messages</div>
+          <div class="stat-value">9</div>
+        </div>
+      </div>
+
+      <div class="grid" style="grid-template-columns: 1.5fr 1fr; gap: var(--sp-5);">
+        <!-- Left -->
+        <div class="flex flex-col gap-5">
+          <!-- Pending requests -->
+          <div class="card">
+            <div class="card-header">
+              <h3 style="font-size: var(--fs-lg);">Pending team requests</h3>
+              <a href="/pages/team-requests.html" class="text-sm">All →</a>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-3" style="padding: var(--sp-3) 0; border-bottom: 1px solid var(--c-border);">
+                <div class="avatar color-3">JD</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="text-bold text-sm">Jane Doe — Federated learning on edge devices</div>
+                  <div class="text-xs muted">CS undergrad · Sem 7 · CGPA 3.78 · Skills: PyTorch, IoT, Linux</div>
+                </div>
+                <div class="flex gap-2">
+                  <a href="/pages/team-requests.html" class="btn btn-sm btn-secondary">Review</a>
+                  <a href="/pages/team-requests.html" class="btn btn-sm btn-success">Accept</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-3" style="padding: var(--sp-3) 0; border-bottom: 1px solid var(--c-border);">
+                <div class="avatar color-5">SI</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="text-bold text-sm">Sara Islam — Federated learning on edge devices</div>
+                  <div class="text-xs muted">CS undergrad · Sem 8 · CGPA 3.91 · Skills: TensorFlow, Mobile</div>
+                </div>
+                <div class="flex gap-2">
+                  <a href="/pages/team-requests.html" class="btn btn-sm btn-secondary">Review</a>
+                  <a href="/pages/team-requests.html" class="btn btn-sm btn-success">Accept</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-3" style="padding: var(--sp-3) 0;">
+                <div class="avatar color-6">RT</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="text-bold text-sm">Rahim Taj — Differential privacy in healthcare</div>
+                  <div class="text-xs muted">CS postgrad · MSc · CGPA 3.85</div>
+                </div>
+                <div class="flex gap-2">
+                  <a href="/pages/team-requests.html" class="btn btn-sm btn-secondary">Review</a>
+                  <a href="/pages/team-requests.html" class="btn btn-sm btn-success">Accept</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Supervisions -->
+          <div class="card">
+            <div class="card-header">
+              <h3 style="font-size: var(--fs-lg);">Projects I supervise</h3>
+              <a href="/pages/my-projects.html" class="text-sm">My projects →</a>
+            </div>
+            <div class="grid grid-cards">
+              <a href="/pages/project-detail.html" class="project-card" style="padding: var(--sp-4);">
+                <div class="project-meta">
+                  <span class="badge badge-accent">Thesis</span>
+                  <span class="badge badge-success"><span class="dot"></span>In progress</span>
+                </div>
+                <h3 style="font-size: var(--fs-md);">Federated learning on edge devices</h3>
+                <p class="text-xs muted">2/3 students · started Jan 2026</p>
+              </a>
+              <a href="/pages/project-detail.html" class="project-card" style="padding: var(--sp-4);">
+                <div class="project-meta">
+                  <span class="badge badge-info">Project</span>
+                  <span class="badge badge-success"><span class="dot"></span>In progress</span>
+                </div>
+                <h3 style="font-size: var(--fs-md);">Privacy-preserving analytics dashboard</h3>
+                <p class="text-xs muted">3/3 students · started Sep 2025</p>
+              </a>
+              <a href="/pages/project-detail.html" class="project-card" style="padding: var(--sp-4);">
+                <div class="project-meta">
+                  <span class="badge badge-accent">Thesis</span>
+                  <span class="badge badge-warn"><span class="dot"></span>Recruiting</span>
+                </div>
+                <h3 style="font-size: var(--fs-md);">Differential privacy in healthcare</h3>
+                <p class="text-xs muted">1/2 students · open</p>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="flex flex-col gap-4">
+          <div class="card">
+            <div class="card-header">
+              <h3 style="font-size: var(--fs-lg);">My thesis slots</h3>
+              <a href="/pages/profile.html" class="text-sm">Edit →</a>
+            </div>
+            <div class="tag-list">
+              <span class="tag">Federated ML for healthcare (1 slot)</span>
+              <span class="tag">Differential privacy (1 slot)</span>
+              <span class="tag">Edge ML for IoT (open)</span>
+            </div>
+            <p class="text-xs muted mt-3 mb-0">Slots are visible on your public profile and in browse.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3 style="font-size: var(--fs-lg);">Students who joined</h3>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center gap-3">
+                <div class="avatar avatar-sm color-3">JD</div>
+                <div style="flex:1;">
+                  <div class="text-sm text-bold">Jane Doe</div>
+                  <div class="text-xs muted">Whiteboard CRDT</div>
+                </div>
+                <a href="/pages/messages.html" class="btn btn-ghost btn-sm">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </a>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="avatar avatar-sm color-4">ML</div>
+                <div style="flex:1;">
+                  <div class="text-sm text-bold">Marcus Lee</div>
+                  <div class="text-xs muted">Privacy dashboard</div>
+                </div>
+                <a href="/pages/messages.html" class="btn btn-ghost btn-sm">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="alert alert-info">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <div>
+              <h4>Office hours coming up</h4>
+              <p>Your consultation block starts Tuesday 2 PM. 3 students are booked.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

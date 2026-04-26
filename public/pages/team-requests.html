@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team requests — ThesisFinder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/pages/dashboard-student.html">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+        ThesisFinder
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/pages/dashboard-student.html">Dashboard</a></li>
+        <li><a href="/pages/browse.html">Browse</a></li>
+        <li><a href="/pages/my-projects.html">My projects</a></li>
+        <li><a href="/pages/team-requests.html" class="active">Requests</a></li>
+        <li><a href="/pages/messages.html">Messages</a></li>
+      </ul>
+      <div class="nav-spacer"></div>
+      <div class="nav-actions">
+        <a href="/pages/profile.html" class="avatar avatar-sm color-3" title="Profile">JD</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container section">
+      <div class="page-header">
+        <div>
+          <h1>Team requests</h1>
+          <p class="subtitle">Manage incoming and outgoing join requests.</p>
+        </div>
+      </div>
+
+      <div data-tabs>
+        <div class="tabs">
+          <button class="tab active" data-tab="incoming">Incoming (3)</button>
+          <button class="tab" data-tab="outgoing">Outgoing (2)</button>
+          <button class="tab" data-tab="archive">Archive</button>
+        </div>
+
+        <!-- Incoming -->
+        <div data-tab-panel="incoming">
+          <div class="flex flex-col gap-3">
+            <div class="card">
+              <div class="flex gap-4 items-start">
+                <div class="avatar color-3">JD</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <strong>Jane Doe</strong>
+                    <span class="badge badge-warn">Pending · 2d ago</span>
+                  </div>
+                  <p class="text-sm muted mt-2 mb-2">
+                    For: <a href="/pages/project-detail.html"><strong>Federated learning on edge devices</strong></a>
+                  </p>
+                  <p class="text-sm">
+                    "Hi Dr. Rahman, I've worked on edge ML projects in C++ and Python — most recently a PyTorch quantization study on a Raspberry Pi 4. I'd love to contribute to the bandwidth-efficient aggregation work. My CGPA is 3.78 and I have weekly time to commit."
+                  </p>
+                  <div class="tag-list mt-3">
+                    <span class="tag">PyTorch</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">React</span>
+                    <span class="tag">Edge ML</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2" style="flex-shrink:0;">
+                  <button class="btn btn-success btn-sm">Accept</button>
+                  <button class="btn btn-secondary btn-sm">View profile</button>
+                  <button class="btn btn-ghost btn-sm" style="color: var(--c-error);">Decline</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="flex gap-4 items-start">
+                <div class="avatar color-5">SI</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <strong>Sara Islam</strong>
+                    <span class="badge badge-warn">Pending · 4d ago</span>
+                  </div>
+                  <p class="text-sm muted mt-2 mb-2">
+                    For: <a href="/pages/project-detail.html"><strong>Federated learning on edge devices</strong></a>
+                  </p>
+                  <p class="text-sm">
+                    "I'm in my final undergrad semester with a mobile background and TF Lite experience. I'd be glad to take the on-device drift detection sub-thread."
+                  </p>
+                  <div class="tag-list mt-3">
+                    <span class="tag">TensorFlow</span>
+                    <span class="tag">Mobile</span>
+                    <span class="tag">Android</span>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2" style="flex-shrink:0;">
+                  <button class="btn btn-success btn-sm">Accept</button>
+                  <button class="btn btn-secondary btn-sm">View profile</button>
+                  <button class="btn btn-ghost btn-sm" style="color: var(--c-error);">Decline</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="flex gap-4 items-start">
+                <div class="avatar color-6">RT</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <strong>Rahim Taj</strong>
+                    <span class="badge badge-warn">Pending · 5d ago</span>
+                  </div>
+                  <p class="text-sm muted mt-2 mb-2">
+                    For: <a href="/pages/project-detail.html"><strong>Differential privacy in healthcare</strong></a>
+                  </p>
+                  <p class="text-sm">
+                    "MSc student. I've completed coursework on cryptography and information theory — interested in the ε-budget formalisation."
+                  </p>
+                </div>
+                <div class="flex flex-col gap-2" style="flex-shrink:0;">
+                  <button class="btn btn-success btn-sm">Accept</button>
+                  <button class="btn btn-secondary btn-sm">View profile</button>
+                  <button class="btn btn-ghost btn-sm" style="color: var(--c-error);">Decline</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Outgoing -->
+        <div data-tab-panel="outgoing" style="display:none;">
+          <div class="flex flex-col gap-3">
+            <div class="card">
+              <div class="flex gap-4 items-start">
+                <div class="avatar color-2">AR</div>
+                <div style="flex:1;">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <strong>Dr. Aysha Rahman</strong>
+                    <span class="badge badge-warn">Pending · 2d ago</span>
+                  </div>
+                  <p class="text-sm muted mt-2 mb-2">
+                    For: <a href="/pages/project-detail.html"><strong>Federated learning on edge devices</strong></a>
+                  </p>
+                  <p class="text-sm">Your message: "Hi Dr. Rahman, I've worked on edge ML projects…"</p>
+                </div>
+                <button class="btn btn-secondary btn-sm" style="flex-shrink:0;">Cancel request</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="flex gap-4 items-start">
+                <div class="avatar color-4">ML</div>
+                <div style="flex:1;">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <strong>Marcus Lee</strong>
+                    <span class="badge badge-success">Accepted · 1d ago</span>
+                  </div>
+                  <p class="text-sm muted mt-2 mb-2">
+                    For: <a href="/pages/project-detail.html"><strong>Real-time collaborative whiteboard</strong></a>
+                  </p>
+                  <p class="text-sm">You're now part of this team.</p>
+                </div>
+                <a href="/pages/messages.html" class="btn btn-secondary btn-sm" style="flex-shrink:0;">Open chat</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Archive empty state -->
+        <div data-tab-panel="archive" style="display:none;">
+          <div class="card">
+            <div class="empty-state">
+              <div class="empty-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+              </div>
+              <h4>Nothing archived yet</h4>
+              <p>Closed and rejected requests will appear here.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

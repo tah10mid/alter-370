@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post a project — ThesisFinder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/pages/dashboard-student.html">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+        ThesisFinder
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/pages/dashboard-student.html">Dashboard</a></li>
+        <li><a href="/pages/browse.html">Browse</a></li>
+        <li><a href="/pages/my-projects.html">My projects</a></li>
+        <li><a href="/pages/team-requests.html">Requests</a></li>
+        <li><a href="/pages/messages.html">Messages</a></li>
+      </ul>
+      <div class="nav-spacer"></div>
+      <div class="nav-actions">
+        <a href="/pages/profile.html" class="avatar avatar-sm color-3" title="Profile">JD</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container container-sm section">
+      <div class="page-header">
+        <div>
+          <h1>Post a new project</h1>
+          <p class="subtitle">Tell the community what you're building, what you need, and what they'll learn.</p>
+        </div>
+      </div>
+
+      <form action="/projects/create" method="POST" data-validate class="flex flex-col gap-4">
+        <!-- Type toggle -->
+        <div class="card">
+          <h3 style="font-size: var(--fs-lg);">Type</h3>
+          <div class="toggle-group">
+            <label class="toggle-card">
+              <input type="radio" name="type" value="thesis">
+              <span class="toggle-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg>
+                Thesis
+              </span>
+              <span class="toggle-desc">Long-form research with a faculty supervisor.</span>
+            </label>
+            <label class="toggle-card">
+              <input type="radio" name="type" value="project" checked>
+              <span class="toggle-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+                Project
+              </span>
+              <span class="toggle-desc">Course / hobby / open-source project with teammates.</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Basics -->
+        <div class="card">
+          <h3 style="font-size: var(--fs-lg);">Basics</h3>
+          <div class="form-row">
+            <label class="label" for="title">Title <span class="req">*</span></label>
+            <input class="input" id="title" name="title" required placeholder="A clear, specific title">
+            <span class="help">e.g. "Federated learning on edge devices for smart agriculture" — not "ML thesis".</span>
+          </div>
+          <div class="form-row">
+            <label class="label" for="description">Description <span class="req">*</span></label>
+            <textarea class="textarea" id="description" name="description" required minlength="100" placeholder="What's the problem? What's your approach? What deliverables do you expect? Be specific." data-autogrow style="min-height: 180px;"></textarea>
+            <span class="help">100+ characters. Markdown is supported.</span>
+          </div>
+          <div class="form-grid">
+            <div class="form-row">
+              <label class="label" for="dept-c">Department</label>
+              <select class="select" id="dept-c" name="dept">
+                <option>Computer Science</option>
+                <option>Electrical Engineering</option>
+                <option>Mechanical Engineering</option>
+                <option>Mathematics</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label class="label" for="supervisor">Supervisor</label>
+              <select class="select" id="supervisor" name="supervisor">
+                <option value="">No supervisor (yet)</option>
+                <option>Dr. Aysha Rahman</option>
+                <option>Dr. Khaled Hossain</option>
+                <option>Dr. Niloy Chakraborty</option>
+              </select>
+              <span class="help">Optional for projects, recommended for theses.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills + slots -->
+        <div class="card">
+          <h3 style="font-size: var(--fs-lg);">Team &amp; skills</h3>
+          <div class="form-grid">
+            <div class="form-row">
+              <label class="label" for="slots">Open slots</label>
+              <input class="input" id="slots" name="slots" type="number" min="1" max="10" value="3">
+            </div>
+            <div class="form-row">
+              <label class="label" for="start_at">Starts</label>
+              <input class="input" id="start_at" name="start_at" type="text" placeholder="e.g. Fall 2026">
+            </div>
+          </div>
+          <div class="form-row">
+            <label class="label">Required skills</label>
+            <div class="tag-input" data-tag-input>
+              <input type="text" placeholder="e.g. Python, PyTorch, React">
+              <input type="hidden" name="skills" value="">
+            </div>
+          </div>
+          <div class="form-row">
+            <label class="label">Tags / interests</label>
+            <div class="tag-input" data-tag-input>
+              <input type="text" placeholder="Topic, area, sub-field">
+              <input type="hidden" name="tags" value="">
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size: var(--fs-lg);">Visibility</h3>
+          <label class="radio mb-2">
+            <input type="radio" name="visibility" value="public" checked>
+            <span><strong>Public</strong> — visible to everyone on ThesisFinder. Recommended.</span>
+          </label>
+          <label class="radio">
+            <input type="radio" name="visibility" value="dept">
+            <span><strong>Department only</strong> — only your department can see this.</span>
+          </label>
+        </div>
+
+        <div class="flex justify-between items-center">
+          <a href="/pages/my-projects.html" class="btn btn-ghost">Cancel</a>
+          <div class="flex gap-2">
+            <button type="submit" name="status" value="draft" class="btn btn-secondary">Save as draft</button>
+            <button type="submit" name="status" value="published" class="btn btn-primary">Publish</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

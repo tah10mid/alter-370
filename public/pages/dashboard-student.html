@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — ThesisFinder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/pages/dashboard-student.html">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+        ThesisFinder
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/pages/dashboard-student.html" class="active">Dashboard</a></li>
+        <li><a href="/pages/browse.html">Browse</a></li>
+        <li><a href="/pages/my-projects.html">My projects</a></li>
+        <li><a href="/pages/team-requests.html">Requests</a></li>
+        <li><a href="/pages/messages.html">Messages</a></li>
+      </ul>
+      <div class="nav-spacer"></div>
+      <div class="nav-actions">
+        <a href="/pages/project-create.html" class="btn btn-primary btn-sm">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          New
+        </a>
+        <a href="/pages/profile.html" class="avatar avatar-sm color-3" title="Profile">JD</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container section">
+      <div class="page-header">
+        <div>
+          <h1 class="serif" style="font-weight: 500;">Welcome back, <em style="color: var(--c-accent); font-style: italic;">Jane</em></h1>
+          <p class="subtitle">Here's what's happening in your projects.</p>
+        </div>
+        <div class="flex gap-2">
+          <a href="/pages/browse.html" class="btn btn-secondary">Find a project</a>
+          <a href="/pages/project-create.html" class="btn btn-primary">Post your own</a>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="grid grid-4 mb-6">
+        <div class="stat">
+          <div class="stat-label">Active projects</div>
+          <div class="stat-value">3</div>
+          <div class="stat-trend">2 in progress</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Open requests</div>
+          <div class="stat-value">2</div>
+          <div class="stat-trend">1 awaiting reply</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Unread messages</div>
+          <div class="stat-value">5</div>
+        </div>
+        <div class="stat">
+          <div class="stat-label">Profile match score</div>
+          <div class="stat-value">86%</div>
+          <div class="stat-trend">+4% this week</div>
+        </div>
+      </div>
+
+      <!-- Two columns -->
+      <div class="grid" style="grid-template-columns: 1.5fr 1fr; gap: var(--sp-5);">
+        <!-- Left: Recommendations -->
+        <div>
+          <div class="card-header" style="border:0; padding:0;">
+            <h3>Recommended for you</h3>
+            <a href="/pages/browse.html" class="text-sm">See all →</a>
+          </div>
+          <div class="grid" style="grid-template-columns: 1fr; gap: var(--sp-3);">
+            <a href="/pages/project-detail.html" class="project-card">
+              <div class="project-meta">
+                <span class="badge badge-accent"><span class="dot"></span>Thesis</span>
+                <span class="text-xs muted">Computer Science</span>
+              </div>
+              <h3>Federated learning on edge devices for smart agriculture</h3>
+              <p class="desc">Investigating low-bandwidth model averaging strategies for resource-constrained IoT sensors deployed across rural farmland.</p>
+              <div class="tag-list">
+                <span class="tag">PyTorch</span>
+                <span class="tag">Edge ML</span>
+                <span class="tag">IoT</span>
+              </div>
+              <div class="footer-row">
+                <span><strong>Dr. Aysha Rahman</strong> · 2/3 slots</span>
+                <span class="badge badge-success"><span class="dot"></span>Open</span>
+              </div>
+            </a>
+
+            <a href="/pages/project-detail.html" class="project-card">
+              <div class="project-meta">
+                <span class="badge badge-info"><span class="dot"></span>Project</span>
+                <span class="text-xs muted">Computer Science</span>
+              </div>
+              <h3>Real-time collaborative whiteboard with operational transforms</h3>
+              <p class="desc">Looking for two collaborators with strong React + WebSocket experience to build a Figma-style multi-cursor canvas for our final-year showcase.</p>
+              <div class="tag-list">
+                <span class="tag">TypeScript</span>
+                <span class="tag">WebSockets</span>
+                <span class="tag">CRDTs</span>
+              </div>
+              <div class="footer-row">
+                <span><strong>Marcus Lee</strong> · 1/3 members</span>
+                <span class="badge badge-success"><span class="dot"></span>Recruiting</span>
+              </div>
+            </a>
+
+            <a href="/pages/project-detail.html" class="project-card">
+              <div class="project-meta">
+                <span class="badge badge-accent"><span class="dot"></span>Thesis</span>
+                <span class="text-xs muted">Computer Science</span>
+              </div>
+              <h3>Differential privacy in healthcare datasets</h3>
+              <p class="desc">A formal study of ε-budgets for clinical trial data releases, with a practical case study on the MIMIC-IV ICU dataset.</p>
+              <div class="tag-list">
+                <span class="tag">Privacy</span>
+                <span class="tag">Healthcare</span>
+                <span class="tag">Statistics</span>
+              </div>
+              <div class="footer-row">
+                <span><strong>Dr. Khaled Hossain</strong> · 1/2 slots</span>
+                <span class="badge badge-warn"><span class="dot"></span>1 slot left</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Activity -->
+        <div class="flex flex-col gap-4">
+          <!-- Recent messages -->
+          <div class="card">
+            <div class="card-header">
+              <h3 style="font-size: var(--fs-lg);">Recent messages</h3>
+              <a href="/pages/messages.html" class="text-sm">Inbox</a>
+            </div>
+            <div class="flex flex-col gap-3">
+              <a href="/pages/messages.html" style="display:flex; gap: var(--sp-3); align-items:center; text-decoration:none; color:inherit;">
+                <div class="avatar avatar-sm color-2">AR</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="text-sm text-bold">Dr. Aysha Rahman</div>
+                  <div class="text-xs muted" style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Sure, let's meet Tuesday at 3 PM. I'll send a calendar…</div>
+                </div>
+                <span class="badge badge-accent">New</span>
+              </a>
+              <a href="/pages/messages.html" style="display:flex; gap: var(--sp-3); align-items:center; text-decoration:none; color:inherit;">
+                <div class="avatar avatar-sm color-4">ML</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="text-sm text-bold">Marcus Lee</div>
+                  <div class="text-xs muted" style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Welcome to the team! I'll add you to the Discord.</div>
+                </div>
+              </a>
+              <a href="/pages/messages.html" style="display:flex; gap: var(--sp-3); align-items:center; text-decoration:none; color:inherit;">
+                <div class="avatar avatar-sm color-5">SI</div>
+                <div style="flex:1; min-width:0;">
+                  <div class="text-sm text-bold">Sara Islam</div>
+                  <div class="text-xs muted" style="white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">Could we sync about the proposal draft this week?</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Open team requests -->
+          <div class="card">
+            <div class="card-header">
+              <h3 style="font-size: var(--fs-lg);">My open requests</h3>
+              <a href="/pages/team-requests.html" class="text-sm">All requests</a>
+            </div>
+            <div class="flex flex-col gap-3">
+              <div>
+                <div class="flex justify-between items-center">
+                  <strong class="text-sm">Federated learning on edge devices</strong>
+                  <span class="badge badge-warn">Pending</span>
+                </div>
+                <p class="text-xs muted mt-2 mb-2">Sent 2 days ago to Dr. Aysha Rahman</p>
+              </div>
+              <div class="divider" style="margin:0;"></div>
+              <div>
+                <div class="flex justify-between items-center">
+                  <strong class="text-sm">Whiteboard CRDT project</strong>
+                  <span class="badge badge-success">Accepted</span>
+                </div>
+                <p class="text-xs muted mt-2 mb-2">Joined Marcus Lee's team yesterday</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tip -->
+          <div class="alert alert-info">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <div>
+              <h4>Tip</h4>
+              <p>Profiles with at least 5 skills and 3 interests get 3× more match suggestions.
+                <a href="/pages/profile.html">Update yours →</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

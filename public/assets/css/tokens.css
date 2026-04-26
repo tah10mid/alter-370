@@ -1,0 +1,130 @@
+/* =========================================================
+   Design tokens — single source of truth for the system.
+   ========================================================= */
+
+:root {
+  /* Neutral ramp (slate-ish) */
+  --c-n-50:  #f8fafc;
+  --c-n-100: #f1f5f9;
+  --c-n-200: #e2e8f0;
+  --c-n-300: #cbd5e1;
+  --c-n-400: #94a3b8;
+  --c-n-500: #64748b;
+  --c-n-600: #475569;
+  --c-n-700: #334155;
+  --c-n-800: #1e293b;
+  --c-n-900: #0f172a;
+
+  /* Brand accent (indigo) */
+  --c-accent:        #4f46e5;
+  --c-accent-hover:  #4338ca;
+  --c-accent-soft:   #eef2ff;
+  --c-accent-fg:     #ffffff;
+
+  /* Secondary (warm sand) for serif accents on hero */
+  --c-warm:          #b45309;
+  --c-warm-soft:     #fff7ed;
+
+  /* Semantic */
+  --c-success:       #10b981;
+  --c-success-soft:  #ecfdf5;
+  --c-warn:          #f59e0b;
+  --c-warn-soft:     #fffbeb;
+  --c-error:         #ef4444;
+  --c-error-soft:    #fef2f2;
+  --c-info:          #0ea5e9;
+  --c-info-soft:     #f0f9ff;
+
+  /* Surfaces (light theme defaults) */
+  --c-bg:            var(--c-n-50);
+  --c-bg-elev:       #ffffff;
+  --c-bg-mute:       var(--c-n-100);
+  --c-border:        var(--c-n-200);
+  --c-border-strong: var(--c-n-300);
+  --c-text:          var(--c-n-900);
+  --c-text-muted:    var(--c-n-500);
+  --c-text-soft:     var(--c-n-600);
+
+  /* Typography */
+  --font-sans:  "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-mono:  ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --fs-xs:  0.75rem;   /* 12 */
+  --fs-sm:  0.875rem;  /* 14 */
+  --fs-md:  1rem;      /* 16 */
+  --fs-lg:  1.125rem;  /* 18 */
+  --fs-xl:  1.25rem;   /* 20 */
+  --fs-2xl: 1.5rem;    /* 24 */
+  --fs-3xl: 1.875rem;  /* 30 */
+  --fs-4xl: 2.5rem;    /* 40 */
+  --fs-5xl: 3.25rem;   /* 52 */
+
+  --lh-tight: 1.2;
+  --lh-snug:  1.4;
+  --lh-base:  1.6;
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semi:    600;
+  --fw-bold:    700;
+
+  /* Spacing scale (4 / 8 / 12 / 16 / 24 / 32 / 48 / 64) */
+  --sp-1:  0.25rem;
+  --sp-2:  0.5rem;
+  --sp-3:  0.75rem;
+  --sp-4:  1rem;
+  --sp-5:  1.5rem;
+  --sp-6:  2rem;
+  --sp-7:  3rem;
+  --sp-8:  4rem;
+
+  /* Radius */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  /* Shadows */
+  --sh-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --sh-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --sh-md: 0 4px 12px rgba(15, 23, 42, 0.08), 0 2px 4px rgba(15, 23, 42, 0.04);
+  --sh-lg: 0 12px 32px rgba(15, 23, 42, 0.12), 0 4px 8px rgba(15, 23, 42, 0.05);
+  --sh-focus: 0 0 0 3px rgba(79, 70, 229, 0.25);
+
+  /* Transitions */
+  --t-fast: 150ms cubic-bezier(.4, 0, .2, 1);
+  --t-base: 200ms cubic-bezier(.4, 0, .2, 1);
+  --t-slow: 250ms cubic-bezier(.4, 0, .2, 1);
+
+  /* Layout */
+  --container: 1200px;
+  --container-sm: 880px;
+  --container-xs: 560px;
+  --nav-h: 64px;
+}
+
+/* Dark theme follows system preference. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-bg:            #0b1220;
+    --c-bg-elev:       #111827;
+    --c-bg-mute:       #1f2937;
+    --c-border:        #1f2937;
+    --c-border-strong: #334155;
+    --c-text:          #e5e7eb;
+    --c-text-muted:    #94a3b8;
+    --c-text-soft:     #cbd5e1;
+
+    --c-accent-soft:   rgba(79, 70, 229, 0.15);
+    --c-success-soft:  rgba(16, 185, 129, 0.12);
+    --c-warn-soft:     rgba(245, 158, 11, 0.12);
+    --c-error-soft:    rgba(239, 68, 68, 0.12);
+    --c-info-soft:     rgba(14, 165, 233, 0.12);
+
+    --sh-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --sh-sm: 0 1px 3px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+    --sh-md: 0 6px 18px rgba(0, 0, 0, 0.5);
+    --sh-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+  }
+}

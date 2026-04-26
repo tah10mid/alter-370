@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile — ThesisFinder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/layout.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="/pages/dashboard-student.html">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+        ThesisFinder
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/pages/dashboard-student.html">Dashboard</a></li>
+        <li><a href="/pages/browse.html">Browse</a></li>
+        <li><a href="/pages/my-projects.html">My projects</a></li>
+        <li><a href="/pages/team-requests.html">Requests</a></li>
+        <li><a href="/pages/messages.html">Messages</a></li>
+      </ul>
+      <div class="nav-spacer"></div>
+      <div class="nav-actions">
+        <a href="/pages/profile.html" class="avatar avatar-sm color-3 active" title="Profile">JD</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="container section">
+      <!-- View mode -->
+      <div data-profile-view>
+        <div class="profile-header mb-5">
+          <div class="avatar avatar-xl color-3">JD</div>
+          <div class="info">
+            <div class="flex items-center gap-3 flex-wrap">
+              <h1>Jane Doe</h1>
+              <span class="badge badge-accent">Student</span>
+            </div>
+            <div class="role-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/></svg> Computer Science · Undergrad</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/></svg> Spring 2026 · Sem 7</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/></svg> CGPA 3.78</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> jane.doe@university.edu</span>
+            </div>
+          </div>
+          <div>
+            <button class="btn btn-secondary" data-profile-edit>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+              Edit profile
+            </button>
+          </div>
+        </div>
+
+        <div class="grid" style="grid-template-columns: 2fr 1fr; gap: var(--sp-5);">
+          <div class="flex flex-col gap-4">
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Skills</h3>
+              <div class="tag-list">
+                <span class="tag">PyTorch</span>
+                <span class="tag">Python</span>
+                <span class="tag">React</span>
+                <span class="tag">Linux</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Docker</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Project interests</h3>
+              <div class="tag-list">
+                <span class="tag">Edge ML</span>
+                <span class="tag">Developer tools</span>
+                <span class="tag">Realtime systems</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Thesis interests</h3>
+              <div class="tag-list">
+                <span class="tag">Federated learning</span>
+                <span class="tag">Privacy-preserving ML</span>
+                <span class="tag">IoT</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Previous work</h3>
+              <ul style="margin:0; padding-left: var(--sp-4); color: var(--c-text-soft); font-size: var(--fs-sm);">
+                <li>Built a CIFAR-10 classifier on Raspberry Pi 4 (course project)</li>
+                <li>Open-source contributor to <code class="mono">FastAPI</code> (3 PRs merged)</li>
+                <li>Hackathon winner — TensorFlow Lite mobile inference (2025)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Profile completeness</h3>
+              <div style="height:8px; background: var(--c-bg-mute); border-radius: var(--r-pill); overflow:hidden;">
+                <div style="height:100%; width:86%; background: var(--c-accent); transition: width var(--t-slow);"></div>
+              </div>
+              <p class="text-xs muted mt-2">86% complete · add a project starting time to reach 100%.</p>
+            </div>
+
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Preferences</h3>
+              <dl style="margin:0; display: grid; grid-template-columns: 1fr 2fr; row-gap: var(--sp-2); font-size: var(--fs-sm);">
+                <dt class="muted">Language</dt><dd style="margin:0;">Python</dd>
+                <dt class="muted">Thesis start</dt><dd style="margin:0;">Fall 2026</dd>
+                <dt class="muted">Project start</dt><dd style="margin:0;">Summer 2026</dd>
+                <dt class="muted">Student ID</dt><dd style="margin:0; font-family: var(--font-mono);">21-12345-1</dd>
+              </dl>
+            </div>
+
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Account</h3>
+              <p class="text-sm muted">Joined March 2025 · Email verified.</p>
+              <button class="btn btn-ghost btn-sm" style="color: var(--c-error); padding-left:0;">
+                Sign out
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Edit mode -->
+      <div data-profile-form style="display:none;">
+        <div class="page-header">
+          <div>
+            <h1>Edit profile</h1>
+            <p class="subtitle">Update your details, skills, and interests.</p>
+          </div>
+          <div class="flex gap-2">
+            <button class="btn btn-secondary" data-profile-cancel>Cancel</button>
+            <button class="btn btn-primary" form="profile-form" type="submit">Save changes</button>
+          </div>
+        </div>
+
+        <form id="profile-form" action="/profile/update" method="POST" data-validate class="grid" style="grid-template-columns: 2fr 1fr; gap: var(--sp-5);">
+          <div class="flex flex-col gap-4">
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Basics</h3>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label class="label">Full name</label>
+                  <input class="input" name="full_name" value="Jane Doe">
+                </div>
+                <div class="form-row">
+                  <label class="label">Email</label>
+                  <input class="input" name="email" type="email" value="jane.doe@university.edu" disabled>
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label class="label">Department</label>
+                  <select class="select" name="dept">
+                    <option selected>Computer Science</option>
+                    <option>Electrical Engineering</option>
+                    <option>Mechanical Engineering</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label class="label">Semester</label>
+                  <input class="input" name="semester" value="Spring 2026">
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label class="label">CGPA</label>
+                  <input class="input" name="cgpa" type="number" min="0" max="4" step="0.01" value="3.78">
+                </div>
+                <div class="form-row">
+                  <label class="label">Student ID</label>
+                  <input class="input" name="student_id" value="21-12345-1">
+                </div>
+              </div>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label class="label">Thesis starting time</label>
+                  <input class="input" name="thesis_starting_time" value="Fall 2026">
+                </div>
+                <div class="form-row">
+                  <label class="label">Project starting time</label>
+                  <input class="input" name="project_starting_time" value="Summer 2026">
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="label">Preferable coding language</label>
+                <input class="input" name="preferable_coding_language" value="Python">
+              </div>
+            </div>
+
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Tags</h3>
+              <div class="form-row">
+                <label class="label">Skills</label>
+                <div class="tag-input" data-tag-input>
+                  <span class="tag tag-removable">PyTorch<button class="tag-x" type="button">×</button></span>
+                  <span class="tag tag-removable">Python<button class="tag-x" type="button">×</button></span>
+                  <span class="tag tag-removable">React<button class="tag-x" type="button">×</button></span>
+                  <input type="text" placeholder="Add a skill">
+                  <input type="hidden" name="skills" value="">
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="label">Project interests</label>
+                <div class="tag-input" data-tag-input>
+                  <span class="tag tag-removable">Edge ML<button class="tag-x" type="button">×</button></span>
+                  <span class="tag tag-removable">Developer tools<button class="tag-x" type="button">×</button></span>
+                  <input type="text" placeholder="Add a project interest">
+                  <input type="hidden" name="project_interests" value="">
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="label">Thesis interests</label>
+                <div class="tag-input" data-tag-input>
+                  <span class="tag tag-removable">Federated learning<button class="tag-x" type="button">×</button></span>
+                  <span class="tag tag-removable">Privacy-preserving ML<button class="tag-x" type="button">×</button></span>
+                  <input type="text" placeholder="Add a thesis interest">
+                  <input type="hidden" name="thesis_interests" value="">
+                </div>
+              </div>
+              <div class="form-row">
+                <label class="label">Previous work</label>
+                <div class="tag-input" data-tag-input>
+                  <span class="tag tag-removable">CIFAR-10 on Raspberry Pi<button class="tag-x" type="button">×</button></span>
+                  <input type="text" placeholder="Add a project, paper or course">
+                  <input type="hidden" name="previous_works" value="">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Avatar</h3>
+              <div class="flex items-center gap-3">
+                <div class="avatar avatar-lg color-3">JD</div>
+                <div>
+                  <button type="button" class="btn btn-secondary btn-sm">Upload</button>
+                  <p class="text-xs muted mt-2 mb-0">Initials are used by default.</p>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <h3 style="font-size: var(--fs-lg);">Programme</h3>
+              <label class="radio mb-2"><input type="radio" name="level" value="undergrad" checked> Undergrad</label><br>
+              <label class="radio"><input type="radio" name="level" value="postgrad"> Postgrad</label>
+            </div>
+            <div class="card" style="border-color: rgba(239,68,68,0.3);">
+              <h3 style="font-size: var(--fs-lg); color: var(--c-error);">Danger zone</h3>
+              <p class="text-sm muted">Delete your account and remove all data permanently.</p>
+              <button type="button" class="btn btn-danger btn-sm">Delete account</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
